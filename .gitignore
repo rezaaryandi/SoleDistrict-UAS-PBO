@@ -1,0 +1,21 @@
+# Build output
+target/
+*.class
+*.jar
+!/.mvn/wrapper/maven-wrapper.jar
+
+# Konfigurasi lokal dan kredensial (JANGAN PERNAH COMMIT)
+.env
+.env.local
+supabase.local.properties
+
+# IDE & OS
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+*.log
