@@ -2,6 +2,15 @@
 
 **SOLEDISTRICT.** adalah aplikasi desktop e-commerce sepatu berbahasa Indonesia yang dibangun dengan **Java Swing + Nimbus Look and Feel + Custom Styling** bergaya **Urban Streetwear × Warm Editorial**, **Maven**, dan **Supabase (PostgreSQL)** sebagai database utama.
 
+## Anggota Kelompok 2
+
+| No | Nama | NIM | Peran |
+|----|------|-----|-------|
+| 1  | Muhammad Reza Aryandi | 250810701100015 | Core System, Model OOP & Autentikasi |
+| 2  | Rafid Khaulika | 250810701100016 | Database Supabase, Repository & Transaksi |
+| 3  | Ahmad Damanhuri | 250810701100046 | Frontend / GUI Pelanggan & Aset Produk |
+| 4  | Reza Nurhakim | 250810701100053 | Frontend / GUI Admin, Tema & Integrasi Pengujian |
+
 ---
 
 ## 1. Prasyarat Lingkungan
